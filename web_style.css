@@ -1,0 +1,151 @@
+body {
+    height: 100vh;
+    overflow: hidden;
+
+}
+
+.container {
+    
+    display: flex;
+    height: 100%;
+        }
+
+.left {
+    padding-left: 86px;
+    padding-top: 86px;
+    flex: 1;
+    color:#3751FE;
+    display: block;
+}
+.left-msg1{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+.left-msg2{
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 46px; 
+    margin-bottom:15px;
+}
+.left-msg3{
+    font-size: 18px;
+    line-height: 46px;
+    color: #00000099;
+    
+}
+.left-msg4{
+    font-size: 20px;
+}
+.info {
+    margin-bottom: 20px;
+ }
+        
+.input-label {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 8px;
+}
+        
+.input-field {
+    width: 90%;
+    padding: 12px 15px;
+    font-size: 18px;
+    border: 1px solid gray;
+    border-left: 3px solid #3751FE;
+    border-radius: 4px;
+
+}
+.credential{
+    width:90%;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    font-size:18px;
+}
+.pass{
+    color:#3751FE;   
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+.btn{
+    display: flex;
+    
+    height: 50px;
+    width:500px;
+    gap:100px;
+    margin-top: 30px;
+}
+.login{
+    background-color:#3751FE;
+    color: white;
+    border-color:#3751FE;
+    width:200px;
+
+    
+}
+.signup{
+    background-color:white;
+    color: #3751FE;
+    border-color:#3751FE;
+    width:200px;
+}
+.social-login {
+    margin-top: 40px;
+    flex-direction: row;
+    display: flex;
+}
+        
+.text {
+    font-size: 18px;
+    color: #666;
+    flex-direction: row;
+    margin-right: 100px;
+}
+        
+.links{
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+        
+.link {
+    font-size: 18px;
+    color: #3751FE;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    flex-direction: row;
+}
+
+.right {
+    padding-left: 86px;
+    padding-top: 86px;
+    width: 778px;
+    background-color:#E5E5E569;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+.Nav{
+    width:80%;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+.Nav-link{
+    color: black;   
+    text-decoration: none;
+    font-size: 24px;
+    
+}
+.cyc_img{
+    position: absolute;
+    top: 210px;
+    left:598px;
+    Width:839px;
+    Height:428px;
+    
+
+}
